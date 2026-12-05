@@ -3,16 +3,134 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#22113A">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://drakkar00417.github.io/ascendre-site/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<style>
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/cormorantgaramond--htM8Efs.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/cormorantgaramond-8jD-iNM8.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/cormorantgaramond-Yp3tKgS4.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/cormorantgaramond-hyjYqXtK.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/cormorantgaramond-Yp3tKgS4.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/cormorantgaramond-hyjYqXtK.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/fonts/cormorantgaramond-Yp3tKgS4.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/fonts/cormorantgaramond-hyjYqXtK.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(assets/fonts/jost-3ord4iYl.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(assets/fonts/jost-w73oTd4g.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/jost-3ord4iYl.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/jost-w73oTd4g.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/jost-3ord4iYl.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/jost-w73oTd4g.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
 <title>ASCENDRE Maison horlogère</title>
 <meta name="description" content="ASCENDRE, maison horlogère française. La 001 Mue : boîtier tonneau, cadran écailles de python et ligne de mue, en noir, bleu nuit et bleu ciel. Bientôt, l'Améthyste. Là où ça casse, on s'élève.">
 <meta property="og:title" content="ASCENDRE · 001 Mue">
 <meta property="og:description" content="Là où ça casse, on s'élève.">
-<meta property="og:image" content="assets/001-mue-noir.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<meta property="og:image" content="https://drakkar00417.github.io/ascendre-site/assets/001-mue-noir.webp">
 <style>
 /* VOICE occasion, hushed: a haute horlogerie house, few words, much air
    IDEA the page behaves like a maison's catalogue: night-violet plates for the objects, ivory pages for the text, and everything moves slowly, like light on steel
@@ -59,12 +177,12 @@ nav.main a:hover,.pre:hover{color:var(--rose-l)}
 .brand{display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none}
 .brand svg{width:30px;height:36px}
 .brand span{font:500 17px var(--serif);letter-spacing:.34em;margin-right:-.34em;color:var(--rose-l)}
-.pre{justify-self:end;font-size:14px;letter-spacing:.06em;border-bottom:1px solid var(--rose);padding-bottom:2px}
+.pre{justify-self:end;font-size:14px;letter-spacing:.06em;border-bottom:1px solid var(--rose);padding:12px 0 2px}
 .menu-btn{display:none;background:none;border:0;color:#E6DCEA;font:400 14px var(--sans);letter-spacing:.06em;padding:10px 0;cursor:pointer;justify-self:start}
 .progress{position:fixed;top:0;left:0;height:2px;width:100%;background:linear-gradient(90deg,var(--rose-d),var(--rose-l));transform-origin:left;transform:scaleX(0);z-index:30}
 /* hero */
 .hero{padding-top:calc(env(safe-area-inset-top,0px) + 130px);overflow:hidden}
-#snow{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:15}
+#snow{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:15;mix-blend-mode:screen}
 /* intro : le A se casse et s'élève, puis le rideau s'ouvre */
 #intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 45%,var(--halo),var(--night) 50%,var(--deep));animation:curtain 1s 2.1s cubic-bezier(.7,0,.2,1) forwards}
 #intro .in-wrap{display:flex;flex-direction:column;align-items:center;gap:18px;animation:introOut .7s 1.9s ease forwards}
@@ -93,7 +211,7 @@ nav.main a:hover,.pre:hover{color:var(--rose-l)}
 .plate::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,237,230,.16) 50%,transparent 60%) no-repeat;background-size:60% 100%;animation:shine 7s 1.5s ease-in-out infinite;pointer-events:none}
 .plate figcaption{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:16px 20px;font-size:13px;color:#E3D8E7;background:linear-gradient(transparent,rgba(10,4,16,.85));display:flex;justify-content:space-between;align-items:center;gap:12px}
 .dots{display:flex;gap:8px}
-.dots button{width:26px;height:26px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.dots button{width:40px;height:40px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
 .dots button i{display:block;width:12px;height:12px;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.5);transition:transform .4s}
 .dots button[aria-pressed=true] i{transform:scale(1.35);box-shadow:0 0 0 2px var(--rose-l)}
 .scroll-hint{position:absolute;left:50%;bottom:22px;z-index:1;width:1px;height:48px;background:linear-gradient(var(--rose-l),transparent);animation:hint 2.4s ease-in-out infinite}
@@ -146,7 +264,7 @@ nav.main a:hover,.pre:hover{color:var(--rose-l)}
 /* mue story */
 .story .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:center}
 .story figure{position:relative;margin:0;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
-.story figure img{width:100%;aspect-ratio:16/9;object-fit:cover;transform:scale(1.12)}
+.story figure img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transform:scale(1.12)}
 .mue-line{display:block;width:220px;height:44px;margin-top:20px;overflow:visible}
 .mue-line path{fill:none;stroke:#E9C1B1;stroke-width:2.5;stroke-linejoin:miter;filter:drop-shadow(0 0 6px rgba(233,193,177,.6))}
 .story ol{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:18px}
@@ -208,7 +326,7 @@ nav.main a:hover,.pre:hover{color:var(--rose-l)}
 /* savoir-faire */
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:48px}
 .steps .ph{overflow:hidden}
-.steps img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform 1.2s var(--ease)}
+.steps img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;transition:transform 1.2s var(--ease)}
 .steps article:hover img{transform:scale(1.06)}
 .steps .num{display:block;font:italic 400 15px var(--serif);color:var(--rose-d);margin-top:18px}
 .steps h3{margin:6px 0 10px}
@@ -222,11 +340,26 @@ select option{color:var(--ink)}
 .check{display:flex;gap:12px;align-items:flex-start;font-size:14px;letter-spacing:0}
 .check input{width:20px;height:20px;margin:2px 0 0;flex:0 0 auto}
 .ok{border:1px solid var(--rose);padding:20px 22px;color:var(--rose-l);animation:up .8s var(--ease) both}
+
+/* pages légales */
+.rgpd{margin:0;font-size:13px;line-height:1.55;color:#BFB2C6;max-width:none}
+dialog.legal{max-width:min(680px,calc(100vw - 32px));max-height:85svh;padding:0;border:1px solid var(--line);background:var(--ivory);color:var(--ink);overflow:auto}
+dialog.legal::backdrop{background:rgba(11,5,18,.75);backdrop-filter:blur(4px)}
+dialog.legal .in{padding:clamp(24px,5vw,48px)}
+dialog.legal h2{font-size:clamp(30px,4vw,42px);margin-bottom:18px}
+dialog.legal h3{font-size:21px;margin:22px 0 6px}
+dialog.legal p{font-size:15px;color:#3B3140}
+dialog.legal .close{position:sticky;top:0;float:right;margin:12px;width:44px;height:44px;border:1px solid #D2C6B8;background:var(--ivory);color:var(--ink);font-size:22px;cursor:pointer}
 /* footer */
 footer{background:#0E0618;color:#CFC3D4;font-size:15px}
 footer .wrap{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:32px}
 footer h4{font:500 18px var(--serif);color:var(--rose-l);margin:0 0 12px;letter-spacing:.02em}
-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:0}
+footer li>a,footer li>button{display:inline-block;padding:9px 0}
+.linkbtn{background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0;text-align:left}
+.linkbtn:hover{color:var(--rose-l)}
+footer li>.linkbtn{padding:11px 0}
+.rgpd .linkbtn{padding:8px 0}
 footer a{text-decoration:none;overflow-wrap:anywhere}
 footer a:hover{color:var(--rose-l)}
 .legal{margin-top:48px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:#9D90A3;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -250,7 +383,11 @@ footer a:hover{color:var(--rose-l)}
  .steps{grid-template-columns:minmax(0,1fr)}
  .etym{grid-template-columns:minmax(0,1fr)}
  .specs div{grid-template-columns:minmax(0,1fr);gap:4px}
- .hero{padding-top:calc(env(safe-area-inset-top,0px) + 110px)}
+ .hero{padding-top:calc(env(safe-area-inset-top,0px) + 96px)}
+ .hero .stage{order:-1}
+ .hero .plate{max-height:58svh;aspect-ratio:4/5}
+ .hero .wrap{gap:28px}
+ .menu-btn{min-height:44px}
  .scroll-hint{display:none}
 }
 @media(max-width:480px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
@@ -468,6 +605,7 @@ footer a:hover{color:var(--rose-l)}
      <label for="pColor">Modèle souhaité<select id="pColor" name="color"><option>001 Mue, noir</option><option>001 Mue, bleu nuit</option><option>001 Mue, bleu ciel</option><option>Améthyste</option><option>Je ne sais pas encore</option></select></label>
      <label class="check" for="pOk"><input id="pOk" type="checkbox" required><span>J'accepte d'être contacté par ASCENDRE au sujet de ses montres.</span></label>
      <p id="pErr" role="alert" style="margin:0;color:#F1B7A6"></p>
+     <p class="rgpd">Vos nom, e-mail et modèle souhaité servent uniquement à vous prévenir de l'ouverture des précommandes. Ils sont conservés au plus 3 ans, ne sont ni vendus ni partagés, et vous pouvez demander à tout moment leur suppression à contact.ascendre@gmail.com. <button type="button" class="linkbtn" data-legal="confidentialite" style="text-decoration:underline">En savoir plus</button></p>
      <div><button class="btn" type="submit">Être informé <span aria-hidden="true">→</span></button></div>
     </form>
    </div>
@@ -483,10 +621,26 @@ footer a:hover{color:var(--rose-l)}
   </div>
   <div><h4>La Maison</h4><ul><li><a href="#collection">La 001 Mue</a></li><li><a href="#amethyste">Améthyste</a></li><li><a href="#savoir-faire">Savoir-faire</a></li><li><a href="#maison">Notre histoire</a></li></ul></div>
   <div><h4>Contact</h4><ul><li><a href="mailto:contact.ascendre@gmail.com">contact.ascendre@gmail.com</a></li><li><a href="https://www.instagram.com/ascendre.watches/" target="_blank" rel="noopener">Instagram : @ascendre.watches</a></li><li><a href="#precommande">Précommande</a></li></ul></div>
-  <div><h4>Informations</h4><ul><li><a href="#top">Mentions légales</a></li><li><a href="#top">Conditions de vente</a></li><li><a href="#top">Confidentialité</a></li><li><a href="#top">Cookies</a></li></ul></div>
+  <div><h4>Informations</h4><ul><li><button class="linkbtn" data-legal="mentions">Mentions légales</button></li><li><button class="linkbtn" data-legal="cgv">Conditions de vente</button></li><li><button class="linkbtn" data-legal="confidentialite">Confidentialité</button></li><li><button class="linkbtn" data-legal="cookies">Cookies</button></li></ul></div>
  </div>
  <div class="wrap legal"><span>© 2026 ASCENDRE. Conçue en France.</span><span>Prototypes en cours de réalisation. Images non contractuelles.</span></div>
 </footer>
+
+<dialog class="legal" id="legal-mentions"><button class="close" aria-label="Fermer">×</button><div class="in"><h2>Mentions légales</h2>
+<h3>Éditeur</h3><p>Ce site présente la marque ASCENDRE, en cours de création par ses deux fondateurs. Contact : contact.ascendre@gmail.com.</p>
+<h3>Hébergeur</h3><p>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+<h3>Propriété intellectuelle</h3><p>Le nom ASCENDRE, le signe A brisé, les textes et les images de ce site appartiennent à leurs auteurs. Toute reproduction sans autorisation est interdite.</p>
+<h3>Images</h3><p>Les images de ce site sont des rendus de présentation, réalisés avant les prototypes. Elles ne sont pas contractuelles.</p></div></dialog>
+<dialog class="legal" id="legal-cgv"><button class="close" aria-label="Fermer">×</button><div class="in"><h2>Conditions de vente</h2>
+<p>Aucune vente n'est ouverte sur ce site pour le moment. Les conditions générales de vente seront publiées ici avant l'ouverture des précommandes : prix, paiement, délais de fabrication et de livraison, droit de rétractation de 14 jours et garanties.</p></div></dialog>
+<dialog class="legal" id="legal-confidentialite"><button class="close" aria-label="Fermer">×</button><div class="in"><h2>Confidentialité</h2>
+<h3>Données collectées</h3><p>Seulement ce que vous écrivez dans le formulaire : prénom et nom, adresse e-mail, modèle souhaité.</p>
+<h3>Pourquoi</h3><p>Pour vous prévenir de l'ouverture des précommandes et du prix. Rien d'autre : pas de revente, pas de partage, pas de publicité ciblée.</p>
+<h3>Durée</h3><p>Trois ans au plus après votre dernier contact avec nous.</p>
+<h3>Vos droits</h3><p>Vous pouvez demander à voir, corriger ou supprimer vos données à tout moment en écrivant à contact.ascendre@gmail.com. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
+<h3>Pour l'instant</h3><p>Le formulaire de cette version du site n'envoie encore rien : aucune donnée ne quitte votre téléphone ou votre ordinateur.</p></div></dialog>
+<dialog class="legal" id="legal-cookies"><button class="close" aria-label="Fermer">×</button><div class="in"><h2>Cookies</h2>
+<p>Ce site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience ou de publicité. C'est pourquoi aucun bandeau ne vous demande votre accord.</p></div></dialog>
 
 <script>
 {
@@ -562,6 +716,10 @@ footer a:hover{color:var(--rose-l)}
 
  /* étincelles autour de l'Améthyste */
  if(!reduce){const ame=$('#amethyste');for(let i=0;i<16;i++){const s=document.createElement('span');s.className='spark';s.style.left=(45+Math.random()*52)+'%';s.style.top=(6+Math.random()*86)+'%';s.style.animationDelay=(Math.random()*3).toFixed(2)+'s';s.style.animationDuration=(2.4+Math.random()*2.4).toFixed(2)+'s';ame.append(s);}}
+
+ /* pages légales */
+ $$('[data-legal]').forEach(b=>b.addEventListener('click',()=>{const d=document.getElementById('legal-'+b.dataset.legal);if(d&&d.showModal)d.showModal();}));
+ $$('dialog.legal').forEach(d=>{d.querySelector('.close').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close();});});
 
  /* formulaire */
  const form=$('#preForm'),err=$('#pErr');
